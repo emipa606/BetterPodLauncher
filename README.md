@@ -64,4 +64,4 @@ Japanese Translate Sub-Mod (by Proxyer): https://steamcommunity.com/sharedfiles/
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/BetterPodLauncher?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2297374652) | range, fuel
+[![Image](https://img.shields.io/github/v/release/emipa606/BetterPodLauncher?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/2297374652) | fuel, range
